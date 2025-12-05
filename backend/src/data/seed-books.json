@@ -1,0 +1,57 @@
+[
+    {
+        "title": "The Great Gatsby",
+        "authors": [
+            "F. Scott Fitzgerald"
+        ],
+        "isbn": "9780743273565",
+        "category": "Fiction",
+        "description": "The story of the fabulously wealthy Jay Gatsby and his new love for the beautiful Daisy Buchanan.",
+        "totalCopies": 5,
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg"
+    },
+    {
+        "title": "To Kill a Mockingbird",
+        "authors": [
+            "Harper Lee"
+        ],
+        "isbn": "9780446310789",
+        "category": "Fiction",
+        "description": "The unforgettable novel of a childhood in a sleepy Southern town and the crisis of conscience that rocked it.",
+        "totalCopies": 3,
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/9780446310789-L.jpg"
+    },
+    {
+        "title": "1984",
+        "authors": [
+            "George Orwell"
+        ],
+        "isbn": "9780451524935",
+        "category": "Dystopian",
+        "description": "Among the seminal texts of the 20th century, Nineteen Eighty-Four is a rare work that grows more haunting as its futuristic purgatory becomes more real.",
+        "totalCopies": 4,
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg"
+    },
+    {
+        "title": "Pride and Prejudice",
+        "authors": [
+            "Jane Austen"
+        ],
+        "isbn": "9780141439518",
+        "category": "Romance",
+        "description": "Few have failed to be charmed by the witty and independent spirit of Elizabeth Bennet in Austen's beloved classic.",
+        "totalCopies": 2,
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg"
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "authors": [
+            "J.D. Salinger"
+        ],
+        "isbn": "9780316769488",
+        "category": "Fiction",
+        "description": "The hero-narrator of The Catcher in the Rye is an ancient child of sixteen, a native New Yorker named Holden Caulfield.",
+        "totalCopies": 3,
+        "coverUrl": "https://covers.openlibrary.org/b/isbn/9780316769488-L.jpg"
+    }
+]

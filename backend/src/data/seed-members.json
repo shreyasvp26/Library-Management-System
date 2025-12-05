@@ -1,0 +1,20 @@
+[
+    {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "memberType": "Student",
+        "status": "active"
+    },
+    {
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "memberType": "Faculty",
+        "status": "active"
+    },
+    {
+        "name": "Alice Johnson",
+        "email": "alice.johnson@example.com",
+        "memberType": "Student",
+        "status": "active"
+    }
+]
