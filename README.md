@@ -1,7 +1,5 @@
 # Libra - Library Management System
 
-![Libra LMS Banner](https://via.placeholder.com/1200x400?text=Libra+LMS)
-
 > A modern, full-stack Library Management System built with the MERN stack. Designed for efficiency, ease of use, and a premium user experience.
 
 ## 🚀 Overview
